@@ -1,0 +1,45 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Variable_Dataflow",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "LakehouseId": {
+      "queryId": "2c92e295-98c0-4d62-a349-6a54a54cf263",
+      "queryName": "LakehouseId"
+    },
+    "Region": {
+      "queryId": "70b429f2-86e5-4353-a58a-816e99d2f116",
+      "queryName": "Region"
+    },
+    "WorkspaceID": {
+      "queryId": "df1402b1-391e-4d35-adf7-eb72d22184ad",
+      "queryName": "WorkspaceID"
+    },
+    "holidaydatacontainer": {
+      "queryId": "d29778ad-298d-4145-95dd-81b9d5b13355",
+      "queryName": "holidaydatacontainer"
+    },
+    "holidaydatacontainer_DataDestination": {
+      "queryId": "ba8bc10e-252a-413c-ba3a-5550ed4e4522",
+      "queryName": "holidaydatacontainer_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"abcd11c8-e852-4708-8447-a52ced8b064f\",\"DatasourceId\":\"f37f4d89-40ff-4e5e-9093-b04902ffd21f\"}"
+    },
+    {
+      "path": "Warehouse",
+      "kind": "Warehouse",
+      "connectionId": "{\"ClusterId\":\"abcd11c8-e852-4708-8447-a52ced8b064f\",\"DatasourceId\":\"752475f1-f026-4da1-b961-05578fbe5b03\"}"
+    }
+  ]
+}
