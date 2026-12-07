@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/valueSet/1.0.0/schema.json",
+  "name": "Prod VS",
+  "variableOverrides": [
+    {
+      "name": "Source_Lakehouse_ID",
+      "value": "e22bfd61-0ae9-49d6-af60-46e19147372b"
+    },
+    {
+      "name": "Source_Workspace_ID",
+      "value": "938547bb-74fb-4d5c-98b9-1f59a6e63110"
+    },
+    {
+      "name": "Destination_Lakehouse_ID",
+      "value": "15f9528f-0aee-44c6-bedf-d5df7f40ba0f\n"
+    },
+    {
+      "name": "Destination_Workspace_ID",
+      "value": "61a1a5b5-3320-4923-a73e-48f6e209869f"
+    },
+    {
+      "name": "SourceTable_Name",
+      "value": "TestCopiedData"
+    },
+    {
+      "name": "Destination_Name",
+      "value": "ProdCopiedData"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/variableLibrary/definition/variables/1.0.0/schema.json",
+  "variables": [
+    {
+      "name": "Source_Lakehouse_ID",
+      "note": "",
+      "type": "String",
+      "value": "bfe39d10-f587-4473-9737-927a2e1c7bc3"
+    },
+    {
+      "name": "Source_Workspace_ID",
+      "note": "",
+      "type": "String",
+      "value": "f7ce60e2-6031-418d-8880-0d82cdd8aef1"
+    },
+    {
+      "name": "Destination_Lakehouse_ID",
+      "note": "",
+      "type": "String",
+      "value": "e22bfd61-0ae9-49d6-af60-46e19147372b"
+    },
+    {
+      "name": "Destination_Workspace_ID",
+      "note": "",
+      "type": "String",
+      "value": "938547bb-74fb-4d5c-98b9-1f59a6e63110"
+    },
+    {
+      "name": "SourceTable_Name",
+      "note": "",
+      "type": "String",
+      "value": "green_tripdata_2017"
+    },
+    {
+      "name": "Destination_Name",
+      "note": "",
+      "type": "String",
+      "value": "TestCopiedData"
+    }
+  ]
+}

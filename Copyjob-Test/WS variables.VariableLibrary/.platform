@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "VariableLibrary",
+    "displayName": "WS variables"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a90884d3-6711-a7ef-437a-3b3a41b149bf"
+  }
+}
